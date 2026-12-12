@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Admin Web App</string>
+    <string name="offline_title">Tidak Ada Koneksi Internet</string>
+    <string name="offline_message">Halaman admin membutuhkan akses internet. Periksa koneksi Wi-Fi atau data seluler Anda lalu coba muat ulang.</string>
+    <string name="offline_toast">Masih belum ada koneksi internet</string>
+    <string name="btn_retry">Coba Lagi</string>
+    <string name="offline_icon_desc">Ikon koneksi terputus</string>
+</resources>
